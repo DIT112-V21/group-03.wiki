@@ -45,10 +45,10 @@ This feature covers the basic movements that the car can do. By using the app th
 
 ### [Camera ](https://github.com/DIT112-V21/group-03/milestone/4)
 
-FR28. The user should be able to view real-time recordings from a camera
-FR29. The user should be able to turn on the camera
-FR30.The user should be able to turn off the camera
-NFR1. The application should be easy to use.
+* FR28. The user should be able to view real-time recordings from a camera
+* FR29. The user should be able to turn on the camera
+* FR30.The user should be able to turn off the camera
+* NFR1. The application should be easy to use.
 
 
 
