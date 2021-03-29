@@ -9,7 +9,8 @@ The system only allows authorised users. They can log in/out and handle their ac
 ##### NFR2. The application should be safe for pet owners and their pets. 
 ##### NFR4. The users’ information should be handled according to GDPR.
 ##### NFR6. The application should get users approval before collecting data
-##### NFR7. The application should be written in English
+##### NFR7. The application should be written in English 
+
 
 ## Avoiding obstacles:
 To avoid crashing into obstacles the car should detect and stop in front of the obstacle. 
