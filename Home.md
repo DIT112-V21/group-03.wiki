@@ -59,4 +59,17 @@ This feature covers the basic movements that the car can do. By using the app th
 * NFR6. The application should get users approval before collecting data.
 * NFR7. The application should be written in English
 
+### [Handling Accounts ](https://github.com/DIT112-V21/group-03/milestone/6)
+
+ 
+* FR1. The system should be allowed only for an authorised user
+* FR2. The user should be able to register in the system.
+* FR3. The system should ask the user for a login and password in order to connect to the application.
+* FR4. The user should be able to edit his details.
+* FR5. The user should be able to log out.
+* NFR1. The application should be easy to use.
+* NFR2. The application should be safe for pet owners and their pets. 
+* NFR4. The users’ information should be handled according to GDPR.
+* NFR6. The application should get users approval before collecting data
+* NFR7. The application should be written in English
 
