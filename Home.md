@@ -50,5 +50,13 @@ This feature covers the basic movements that the car can do. By using the app th
 * FR30.The user should be able to turn off the camera
 * NFR1. The application should be easy to use.
 
+### [Feedback ](https://github.com/DIT112-V21/group-03/milestone/5)
+
+* FR31. The user shall be able to leave feedback in their profile.
+* FR32. The application should be able to track whenever a system crashes and collect the data.
+* NFR1. The application should be easy to use.
+* NFR4. The users’ information should be handled according to GDPR.
+* NFR6. The application should get users approval before collecting data.
+* NFR7. The application should be written in English
 
 
