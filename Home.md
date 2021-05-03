@@ -1,6 +1,6 @@
 # **Welcome to the group-03 wiki!**
 **Quicklinks**
-- [Milestones](https://github.com/DIT112-V21/group-03/wiki/Basic-Obstacle-Avoidance)
+- [Milestones](https://github.com/DIT112-V21/group-03/milestones)
 
 
 ## Features
@@ -25,7 +25,7 @@ This feature covers the basic movements that the car can do. By using the app th
 * NFR1. The application should be easy to use.
 * NFR2. The application should be safe for pet owners and their pets. 
 
-### [Smart Pet Buddy App](https://github.com/DIT112-V21/group-03/milestone/3)
+### [Smart Pet Buddy App](https://github.com/DIT112-V21/group-03/wiki/Smart-Pet-Buddy-App)
 
 * FR18. The application should allow users to control the car remotely.
 * FR19. The application should provide a manual mode for playing.
@@ -43,14 +43,14 @@ This feature covers the basic movements that the car can do. By using the app th
 * NFR6. The application should get users approval before collecting data
 * NFR7. The application should be written in English
 
-### [Camera ](https://github.com/DIT112-V21/group-03/milestone/4)
+### [Camera ](https://github.com/DIT112-V21/group-03/wiki/Camera)
 
 * FR28. The user should be able to view real-time recordings from a camera
 * FR29. The user should be able to turn on the camera
 * FR30.The user should be able to turn off the camera
 * NFR1. The application should be easy to use.
 
-### [Feedback ](https://github.com/DIT112-V21/group-03/milestone/5)
+### [Feedback ](https://github.com/DIT112-V21/group-03/wiki/Feedback)
 
 * FR31. The user shall be able to leave feedback in their profile.
 * FR32. The application should be able to track whenever a system crashes and collect the data.
@@ -59,7 +59,7 @@ This feature covers the basic movements that the car can do. By using the app th
 * NFR6. The application should get users approval before collecting data.
 * NFR7. The application should be written in English
 
-### [Handling Accounts ](https://github.com/DIT112-V21/group-03/milestone/6)
+### [Handling Accounts ](https://github.com/DIT112-V21/group-03/wiki/Handling-Accounts)
 
  
 * FR1. The system should be allowed only for an authorised user
