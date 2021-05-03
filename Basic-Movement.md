@@ -19,3 +19,6 @@ This feature covers the basic movements that the car can do. By using the app th
 - [Steer the car left and right](https://github.com/DIT112-V21/group-03/issues/11)
 - [Start and turn off the car](https://github.com/DIT112-V21/group-03/issues/7)
 - [Set and adjust velocity](https://github.com/DIT112-V21/group-03/issues/14)
+
+## Milestone
+[Milestone - Basic Car Movement](https://github.com/DIT112-V21/group-03/milestone/2)
