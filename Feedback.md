@@ -11,3 +11,4 @@ The user should be able to give feedback on the application.
 4. The application should be written in English
 
 ## Related user stories
+We are continuously working on updating and adding new user stories. This feature has no user stories yet.
