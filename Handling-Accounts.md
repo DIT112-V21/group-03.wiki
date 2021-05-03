@@ -22,4 +22,4 @@ The system only allows authorised users. They can log in/out and handle their ac
 - [Car settings](https://github.com/DIT112-V21/group-03/issues/29)
 
 ## Milestone
-- [Handling Accounts](https://github.com/DIT112-V21/group-03/milestone/6)
+- [Milestone - Handling Accounts](https://github.com/DIT112-V21/group-03/milestone/6)
