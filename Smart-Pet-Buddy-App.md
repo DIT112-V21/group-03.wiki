@@ -20,6 +20,7 @@ The car can be controlled manually by the user and it can also provide an automa
 5. The application should be written in English
 
 ## Related user stories
+#### User stories
 - [Car can be controlled manually by user](https://github.com/DIT112-V21/group-03/issues/13)
 - [Automated Mode Play Sessions](https://github.com/DIT112-V21/group-03/issues/28)
 - [Stop Play Session ](https://github.com/DIT112-V21/group-03/issues/50) 
@@ -31,3 +32,6 @@ The car can be controlled manually by the user and it can also provide an automa
 - [Access favorite functions from home page](https://github.com/DIT112-V21/group-03/issues/32)
 - [Switch Control Mode](https://github.com/DIT112-V21/group-03/issues/48)
 - [Compatible with iOS devices](https://github.com/DIT112-V21/group-03/issues/49)
+
+#### Milestone
+- [Milestone - Smart Pet Buddy App](https://github.com/DIT112-V21/group-03/milestone/3)
