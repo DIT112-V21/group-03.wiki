@@ -9,8 +9,9 @@ A camera on the car allows the user to view in real-time what the car can see.
 1. The application should be easy to use.
 
 ## Related user stories
+#### User stories
 - [Race Mode Video Streaming](https://github.com/DIT112-V21/group-03/issues/31)
 
-## Milestone
+#### Milestone
 - [Milestone - Camera](https://github.com/DIT112-V21/group-03/milestone/4)
 
