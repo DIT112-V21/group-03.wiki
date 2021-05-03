@@ -4,7 +4,7 @@
 
 
 ## Features
-### [Basic Obstacle Avoidance](https://github.com/DIT112-V21/group-03/milestone/1)
+### [Basic Obstacle Avoidance](https://github.com/DIT112-V21/group-03/wiki/Basic-Obstacle-Avoidance)
 To avoid crashing into obstacles the car should detect and stop in front of the obstacle. 
 * FR6. The car shall be able to identify an obstacle.
 * FR7. The car should be able to stop within the threshold 20 cm before the obstacle.
@@ -12,7 +12,7 @@ To avoid crashing into obstacles the car should detect and stop in front of the 
 * FR9. The car should be able to reverse/change direction after stopping for an obstacle. 
 * NFR2. The application should be safe for pet owners and their pets. 
 
-### [Basic Movement ](https://github.com/DIT112-V21/group-03/wiki/Basic-Movement)
+### [Basic Movement ](https://github.com/DIT112-V21/group-03/wiki/Basic-Car-Movement)
 This feature covers the basic movements that the car can do. By using the app the user can steer the car and set its velocity.
 * FR10. The user can manually start the car via the application.
 * FR11. The user can manually turn off the car via the application.
