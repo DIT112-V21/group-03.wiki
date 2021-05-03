@@ -22,4 +22,4 @@ This feature covers the basic movements that the car can do. By using the app th
 - [Set and adjust velocity](https://github.com/DIT112-V21/group-03/issues/14)
 
 #### Milestone
-[Milestone - Basic Car Movement](https://github.com/DIT112-V21/group-03/milestone/2)
+- [Milestone - Basic Car Movement](https://github.com/DIT112-V21/group-03/milestone/2)
