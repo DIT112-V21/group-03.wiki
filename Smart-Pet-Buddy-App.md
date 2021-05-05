@@ -22,7 +22,6 @@ The car can be controlled manually by the user and it can also provide an automa
 - [Confirm connection](https://github.com/DIT112-V21/group-03/issues/26)
 - [Implement UI design in the app](https://github.com/DIT112-V21/group-03/issues/15)
 - [Race Mode Control](https://github.com/DIT112-V21/group-03/issues/30)
-- [Race Mode Video Streaming](https://github.com/DIT112-V21/group-03/issues/31)
 - [Home Page](https://github.com/DIT112-V21/group-03/issues/51)
 - [Access favorite functions from home page](https://github.com/DIT112-V21/group-03/issues/32)
 - [Switch Control Mode](https://github.com/DIT112-V21/group-03/issues/48)
