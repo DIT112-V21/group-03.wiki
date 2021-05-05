@@ -11,7 +11,7 @@ To avoid crashing into obstacles the car should detect and stop in front of the 
 
 ## Related user stories and milestone
 #### User stories
-* [Car can avoid obstaces](https://github.com/DIT112-V21/group-03/issues/5)
+* [Car can avoid obstacles](https://github.com/DIT112-V21/group-03/issues/5)
 * [Car can reverse when hitting an obstacle](https://github.com/DIT112-V21/group-03/issues/6)
 * [Bluetooth Connectivity](https://github.com/DIT112-V21/group-03/issues/33)
 
