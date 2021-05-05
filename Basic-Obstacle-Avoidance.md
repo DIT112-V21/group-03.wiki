@@ -4,8 +4,7 @@ To avoid crashing into obstacles the car should detect and stop in front of the 
 #### Functional requirements
 1. The car shall be able to identify an obstacle.
 2. The car should be able to stop within the threshold 20 cm before the obstacle.
-3. The car should be able to identify a pet by detecting a Bluetooth tag on its collar.
-4. The car should be able to reverse/change direction after stopping for an obstacle.
+3. The car should be able to reverse/change direction after stopping for an obstacle. 
 
 #### Non-functional requirements
 1. The application should be safe for pet owners and their pets.
