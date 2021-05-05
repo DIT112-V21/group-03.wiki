@@ -33,33 +33,29 @@ This feature covers the basic movements that the car can do. By using the app th
 ##### NFR1. The application should be easy to use. 
 ##### NFR2. The application should be safe for pet owners and their pets. 
  
-## The application:
-The car can be controlled manually by the user and it can also provide an automatic mode. The user can schedule play sessions in the application so that the pet is activated even if the owner is unavailable. The application also collects usage data to improve.
+## Smart Pet Buddy App :
+The car can be controlled manually by the user and it can also provide an automatic mode. 
 ##### FR18. The application should allow users to control the car remotely.
 ##### FR19. The application should provide a manual mode for playing.
-##### FR 20. The application should provide an automatic mode for playing.
-##### FR 21. The application should be able to save historical data about user habits and analyse it.
-##### FR 22. The application should suggest exercise/play based on the data. 
-##### FR23. The system should allow the user to schedule play sessions in the app.
-##### FR24. The system should allow the user to set a duration for play sessions in the app.
-##### FR25. The user can create a sequence of movement patterns that the car remembers and the pet can play with
-##### FR26. The application should notify the user if the car stops unintentionally in automatic mode
-##### FR27. The application should display _some information_ to the user when using the application in manual mode.
+##### FR20. The application should provide an automatic mode for playing.
+##### FR21. The user can choose pre-made movement patterns.
+##### FR22. The application should display current speed information to the user when using the application in manual mode.
+
 ##### NFR1. The application should be easy to use. 
 ##### NFR2. The application should be safe for pet owners and their pets. 
 ##### NFR4. The users’ information should be handled according to GDPR. 
-##### NFR6. The application should get users approval before collecting data
+##### NFR6. The application should get users approval before collecting data.
 ##### NFR7. The application should be written in English
 
 ## Camera:
 A camera on the car allows the user to view in real-time what the car can see. 
 ##### FR28. The user should be able to view real-time recordings from a camera
 ##### FR29. The user should be able to turn on the camera
-##### FR30.The user should be able to turn off the camera
+##### FR30. The user should be able to turn off the camera
 ##### NFR1. The application should be easy to use.
  
 ## Feedback:
-The user should be able to give feedback on the application. 
+The user should be able to give feedback on the application. The application collects usage data for future improvements. 
 ##### FR31. The user shall be able to leave feedback in their profile.
 ##### FR32. The application should be able to track whenever a system crashes and collect the data.
 ##### NFR1. The application should be easy to use.
