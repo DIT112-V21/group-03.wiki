@@ -26,6 +26,7 @@ The car can be controlled manually by the user and it can also provide an automa
 - [Access favorite functions from home page](https://github.com/DIT112-V21/group-03/issues/32)
 - [Switch Control Mode](https://github.com/DIT112-V21/group-03/issues/48)
 - [Compatible with iOS devices](https://github.com/DIT112-V21/group-03/issues/49)
+- [Confirm disconnection](https://github.com/DIT112-V21/group-03/issues/71)
 
 #### Milestone
 - [Milestone - Smart Pet Buddy App](https://github.com/DIT112-V21/group-03/milestone/3)
