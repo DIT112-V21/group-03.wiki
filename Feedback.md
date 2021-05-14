@@ -11,7 +11,6 @@ The user should be able to give feedback on the application.
 
 ## Related user stories and milestone
 #### User stories
-We are continuously working on updating and adding new user stories. This feature has no user stories yet.
-
+- [User Feedback](https://github.com/DIT112-V21/group-03/issues/72)
 #### Milestone
 - [Milestone - Feedback](https://github.com/DIT112-V21/group-03/milestone/5)
