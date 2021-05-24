@@ -14,4 +14,10 @@ Our product is a Smart Pet Buddy app based on a smart car platform that provides
 - #### [Feedback ](https://github.com/DIT112-V21/group-03/wiki/Feedback)
 - #### [Handling Accounts ](https://github.com/DIT112-V21/group-03/wiki/Handling-Accounts)
 
+## Documentation
+- #### [User manual](https://docs.google.com/document/d/1OZQvis3kSovFh0D3ZtE9aP5NExzIrrv81D5-W7weGXw/edit)
+- #### [Installation guide](add link)
+- #### [Class diagram (?)](add link)
+
+
 
