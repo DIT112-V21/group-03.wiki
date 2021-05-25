@@ -20,6 +20,8 @@
 ## Racemode 
 * To regulate the speed press GAS and BREAK.
 * To steer the car, tilt your phone to the left and to the right.
+<img width="500" alt="Screenshot 2021-05-25 at 17 25 35" src="https://user-images.githubusercontent.com/59511737/119532767-79669c80-bd85-11eb-84d5-e20aa217897b.png">
+
 ## Auto mode
 * Press on the session to start. 
 * To stop, press the session again.
