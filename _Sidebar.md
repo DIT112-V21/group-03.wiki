@@ -1,12 +1,13 @@
-# Overview
-### [Quick start](Quick-start)	 
+# Overview 
 
  [Overview of requirements](https://github.com/DIT112-V21/group-03/wiki/Overview-of-requirements)
+
  [Milestones](https://github.com/DIT112-V21/group-03/milestones)
 
 
 # Get started
 [Installation guide](https://github.com/DIT112-V21/group-03/wiki/Installation-guide)
+
 [Developer guide](https://github.com/DIT112-V21/group-03/wiki/Developer-Guide)
 
 # Features	
