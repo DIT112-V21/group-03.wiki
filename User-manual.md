@@ -25,5 +25,8 @@
 ## Auto mode
 * Press on the session to start. 
 * To stop, press the session again.
+
+<img width="200" alt="Screenshot 2021-05-25 at 17 25 58" src="https://user-images.githubusercontent.com/59511737/119532961-ab77fe80-bd85-11eb-8636-ec8e2fd8a654.png">
+
 ## Settings
 * Press Edit Profile to edit user details (name, email, password and location)
