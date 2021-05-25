@@ -5,14 +5,14 @@
 
  [Features](Features)	
 
-# Test Design	
+# Features	
  [Interfaces](Interfaces)
 
  [XML specification](XML-specification)	
 
  [Test_create tool](Test_create-tool)	
 
-# Running a test	
+# User Manual	
  [Local test](Local-test)	
 
  [Remote test](Remote-test)	
