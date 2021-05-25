@@ -26,6 +26,12 @@ The user can provide feedback on the application.
 
 
 ## Contributors
+- Astrid Berntsson
+- Ann-Sofie Eriksson
+- Emilie Anthony
+- Ina Johnson
+- Olga Ratushniak
+- Renyuan Huang
 
 
 
