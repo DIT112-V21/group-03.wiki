@@ -30,3 +30,5 @@
 
 ## Settings
 * Press Edit Profile to edit user details (name, email, password and location)
+
+<img width="200" alt="Screenshot 2021-05-25 at 17 27 23" src="https://user-images.githubusercontent.com/59511737/119533196-e67a3200-bd85-11eb-9e84-a6a292c022d1.png">
