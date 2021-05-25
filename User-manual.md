@@ -1,0 +1,20 @@
+## Homepage
+* To connect to the smart car, press the button in the middle of the page. (This must be done to control the car.)
+## Control panel/Normal mode
+* Press the arrows to control the car. 
+  - Press the arrow pointing up to move forward 	
+  - Press the arrow pointing down to reverse 
+  - Hold the arrow pointing left to turn to the left, when the arrow is released the car moves 
+    straight again 
+  - Hold the arrow pointing right to turn to the right, when the arrow is released the car moves 
+    straight again 
+* There are five different speed options and the current speed is displayed at the bottom of the 
+   screen. Press + to increase and press – to decrease the speed.
+## Racemode 
+* To regulate the speed press GAS and BREAK.
+* To steer the car, tilt your phone to the left and to the right.
+## Auto mode
+* Press on the session to start. 
+* To stop, press the session again.
+## Settings
+* Press Edit Profile to edit user details (name, email, password and location)
