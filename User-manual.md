@@ -1,8 +1,6 @@
 ## Homepage
 * To connect to the smart car, press the button in the middle of the page. (This must be done to control the car.)
 
-<img width="200" alt="Screenshot 2021-05-25 at 17 22 47" src="https://user-images.githubusercontent.com/59511737/119528777-c9436480-bd81-11eb-86f4-dc6932cc75eb.png">
-
 ## Control panel/Normal mode
 * Press the arrows to control the car. 
   - Press the arrow pointing up to move forward 	
