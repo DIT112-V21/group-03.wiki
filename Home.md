@@ -25,4 +25,7 @@ The user can provide feedback on the application.
 - #### [Class diagram (?)](add link)
 
 
+## Contributors
+
+
 
