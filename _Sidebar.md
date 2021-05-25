@@ -6,11 +6,17 @@
  [Features](Features)	
 
 # Features	
- [Interfaces](Interfaces)
+ [Basic Car Movement](https://github.com/DIT112-V21/group-03/wiki/Basic-Car-Movement)
 
- [XML specification](XML-specification)	
+ [Basic Obstacle Avoidance](https://github.com/DIT112-V21/group-03/wiki/Basic-Obstacle-Avoidance)	
 
- [Test_create tool](Test_create-tool)	
+ [Smart Pet Buddy App](https://github.com/DIT112-V21/group-03/wiki/Smart-Pet-Buddy-App)	
+ 
+ [Handling Accounts](https://github.com/DIT112-V21/group-03/wiki/Handling-Accounts)
+
+ [Camera](https://github.com/DIT112-V21/group-03/wiki/Camera)
+
+ [Feedback](https://github.com/DIT112-V21/group-03/wiki/Feedback)
 
 # User Manual	
  [User Manual](https://github.com/DIT112-V21/group-03/wiki/User-manual)	
