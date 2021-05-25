@@ -2,8 +2,12 @@
 ### [Quick start](Quick-start)	 
 
  [Overview of requirements](https://github.com/DIT112-V21/group-03/wiki/Overview-of-requirements)
+ [Milestones](https://github.com/DIT112-V21/group-03/milestones)
 
- [Features](Features)	
+
+# Get started
+[Installation guide](https://github.com/DIT112-V21/group-03/wiki/Installation-guide)
+[Developer guide](https://github.com/DIT112-V21/group-03/wiki/Developer-Guide)
 
 # Features	
  [Basic Car Movement](https://github.com/DIT112-V21/group-03/wiki/Basic-Car-Movement)
@@ -18,8 +22,11 @@
 
  [Feedback](https://github.com/DIT112-V21/group-03/wiki/Feedback)
 
-# User Manual	
+# Documentation	
  [User Manual](https://github.com/DIT112-V21/group-03/wiki/User-manual)	
+
+
+
 	
 
 
