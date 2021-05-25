@@ -1,5 +1,6 @@
 ## Homepage
-* To connect to the smart car, press the button in the middle of the page. (This must be done to control the car.)
+* To connect to the smart car, press the button in the middle of the page. (This must be done to control the car.) 
+
 
 <img width="200" alt="Screenshot 2021-05-25 at 17 22 47" src="https://user-images.githubusercontent.com/59511737/119528777-c9436480-bd81-11eb-86f4-dc6932cc75eb.png">
 
@@ -13,6 +14,9 @@
     straight again 
 * There are five different speed options and the current speed is displayed at the bottom of the 
    screen. Press + to increase and press – to decrease the speed.
+
+<img width="200" alt="Screenshot 2021-05-25 at 17 24 28" src="https://user-images.githubusercontent.com/59511737/119532241-ff361800-bd84-11eb-9267-097251c13c03.png">
+
 ## Racemode 
 * To regulate the speed press GAS and BREAK.
 * To steer the car, tilt your phone to the left and to the right.
