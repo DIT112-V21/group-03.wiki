@@ -1,5 +1,7 @@
 # Overview 
 
+ * [Home](https://github.com/DIT112-V21/group-03/wiki)
+
  * [Overview of requirements](https://github.com/DIT112-V21/group-03/wiki/Overview-of-requirements)
 
  * [Milestones](https://github.com/DIT112-V21/group-03/milestones)
