@@ -2,6 +2,8 @@
 
 Our product is a Smart Pet Buddy app based on a smart car platform that provides pet owners with a solution for improving their pet care routine through manually controlled and automated play sessions. By combining the different opportunities to control the car, you can create a fun and engaging way to keep your pet active on a daily basis.
 
+![landing_logo (1) (1)](https://user-images.githubusercontent.com/59511737/119528453-79fd3400-bd81-11eb-962a-f8f90888ebec.png)
+
 ## Features
 - #### [Basic Obstacle Avoidance](https://github.com/DIT112-V21/group-03/wiki/Basic-Obstacle-Avoidance)
 To avoid crashing into obstacles, the car detects and stop in front of obstacles.
