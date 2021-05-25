@@ -13,17 +13,8 @@
  [Test_create tool](Test_create-tool)	
 
 # User Manual	
- [Local test](Local-test)	
+ [User Manual](https://github.com/DIT112-V21/group-03/wiki/User-manual)	
+	
 
- [Remote test](Remote-test)	
-
- [Pooling tests](Pooling-tests)	
-
- [Sample rate](Sample-rate)	
-
-# Other	
- [Analysis and diagnostics](Analysis-and-diagnostics)	
-
- [Troubleshooting](Troubleshooting)
 
   
