@@ -97,7 +97,7 @@ In order to change your profile photo:
 3. Click [SAVE] to commit the changes.
 
 ## Settings
-<img width="200" alt="Screenshot_1622014932" src="https://user-images.githubusercontent.com/71220945/119622615-993ea480-be07-11eb-9d67-6c38eb2a2f70.png">
+<img width="200" alt="Screenshot 2021-05-26 at 10 23 30" src="https://user-images.githubusercontent.com/70329958/119628976-e32a8900-be0d-11eb-906b-117cf78f7a55.png">
 
 You can use the following fields:
 * Reminders - Go to set reminders for play sessions
@@ -131,7 +131,7 @@ In order to change Language:
 ### Reminders
 
 <img width="200" alt="Screenshot 2021-05-26 at 10 23 49" src="https://user-images.githubusercontent.com/70329958/119628960-defe6b80-be0d-11eb-8e93-37da41b9842d.png">
-<img width="200" alt="Screenshot 2021-05-26 at 10 23 30" src="https://user-images.githubusercontent.com/70329958/119628976-e32a8900-be0d-11eb-906b-117cf78f7a55.png">
+
 In order to set up reminders for your play sessions:
 1. Click on [Enter session name] and write something
 2. Pick a time for the reminder by clicking [MORNING], 
