@@ -20,7 +20,7 @@ The system only allows authorised users. They can log in/out and handle their ac
 - [Sign up page in the app](https://github.com/DIT112-V21/group-03/issues/10)
 - [Log out](https://github.com/DIT112-V21/group-03/issues/25)
 - [Edit profile](https://github.com/DIT112-V21/group-03/issues/24)
-- [Car settings](https://github.com/DIT112-V21/group-03/issues/29)
+- [Car settings](https://github.com/DIT112-V21/group-03/issues/29) [Not implemented]
 
 #### Milestone
 - [Milestone - Handling Accounts](https://github.com/DIT112-V21/group-03/milestone/6)
