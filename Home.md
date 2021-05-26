@@ -30,7 +30,7 @@ The user can provide feedback on the application.
 - Ann-Sofie Eriksson
 - Emilie Anthony
 - Ina Johnson
-- Olga Ratushniak
+- [Olga Ratushniak](https://github.com/olgaratu)
 - Renyuan Huang
 
 
