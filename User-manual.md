@@ -99,6 +99,7 @@ In order to change your profile photo:
 ## Settings
 <img width="200" alt="Screenshot_1622014932" src="https://user-images.githubusercontent.com/71220945/119622615-993ea480-be07-11eb-9d67-6c38eb2a2f70.png">
 
+<img width="200" alt="Screenshot 2021-05-26 at 10 27 18" src="https://user-images.githubusercontent.com/70329958/119628924-d60d9a00-be0d-11eb-98ab-23d23d51bbf7.png">
 You can use the following fields:
 * Reminders - Go to set reminders for play sessions
 * Privacy & security - Update privacy settings
