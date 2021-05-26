@@ -102,6 +102,12 @@ In order to change your profile photo:
 ## Leave a Feedback
 
 <img width="200" alt="Screenshot_1622014932" src="https://user-images.githubusercontent.com/71220945/119623329-59c48800-be08-11eb-886f-7a6308eb993a.png">
+<img width="200" alt="Screenshot_1622016012" src="https://user-images.githubusercontent.com/71220945/119624460-77deb800-be09-11eb-8356-57ec564045b3.png">
+<img width="200" alt="Screenshot_1622016018" src="https://user-images.githubusercontent.com/71220945/119624453-76ad8b00-be09-11eb-8b7d-0b5d72649659.png">
+<img width="200" alt="Screenshot_1622016033" src="https://user-images.githubusercontent.com/71220945/119624448-74e3c780-be09-11eb-8f4f-8806f7f97577.png">
+
+
+
 
 ### Report a Bug
 Please let us know so we can improve this!
