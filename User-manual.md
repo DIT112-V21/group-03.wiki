@@ -1,4 +1,9 @@
 # Get Started
+
+<img width="200" alt="Screenshot_1622014797" src="https://user-images.githubusercontent.com/71220945/119621401-5d570f80-be06-11eb-930d-bceb70ed965f.png">
+<img width="200" alt="Screenshot_1622014458" src="https://user-images.githubusercontent.com/71220945/119620836-bc685480-be05-11eb-8b38-a15d0915d02d.png">
+<img width="200" alt="Screenshot_1622014454" src="https://user-images.githubusercontent.com/71220945/119620921-d1dd7e80-be05-11eb-818e-a9594caed8cf.png">
+
 ## Sign Up
 The application is designed only for registered users.
 
@@ -6,8 +11,6 @@ In order to sign up the application:
 1. Choose ‘Sign Up’ on a landing page.
 2. Fill in your Name, Email and Password (it should be at least 6 symbols length).
 3. Press ‘Sign Up’.
-
-<img width="200" alt="Screenshot 2021-05-25 at 17 53 40" src="https://user-images.githubusercontent.com/59511737/119619061-e587e580-be03-11eb-9dc6-2a8a3b586bbd.png">
 
 ## Log In
 In order to log in the application manually:
@@ -23,9 +26,9 @@ In order to log in using default third-party authentication:
 
 
 # Homepage
-* To connect to the smart car, press the button in the middle of the page. This must be done to control the car.
-
-
+* To connect to the smart car, press the button <img width="50" alt="Screenshot 2021-05-25 at 17 19 44" src="https://user-images.githubusercontent.com/71220945/119623893-e8390980-be08-11eb-987c-15856c5b8ac7.png">
+ in the middle of the page. 
+This must be done to control the car.
 
 <img width="200" alt="Screenshot 2021-05-25 at 17 22 47" src="https://user-images.githubusercontent.com/59511737/119528777-c9436480-bd81-11eb-86f4-dc6932cc75eb.png">
 
@@ -33,6 +36,10 @@ In order to log in using default third-party authentication:
 There are two options to play with a pet. Default Play screen with Manual Mode and possibility to switch to second screen with a Race mode.
 
 ## Manual Mode
+
+<img width="200" alt="Screenshot_1622014887" src="https://user-images.githubusercontent.com/71220945/119621849-e2dabf80-be06-11eb-92f5-9b65271d6606.png">
+<img width="200" alt="Screenshot_1622014895" src="https://user-images.githubusercontent.com/71220945/119621840-e110fc00-be06-11eb-8e40-19038f4f5135.png">
+
 Use the arrows to control the car. 
 1. Press the arrow pointing up to move forward.
 2. Press the arrow pointing down to reverse.
@@ -43,24 +50,33 @@ Use the arrows to control the car.
  Press + to increase and press – to decrease the speed.
 
 
-<img width="200" alt="Screenshot 2021-05-25 at 17 24 28" src="https://user-images.githubusercontent.com/59511737/119532241-ff361800-bd84-11eb-9267-097251c13c03.png">
-
 ## Race Mode
 1. Click on [RACE MODE] on the Play page
 2. To regulate the speed press GAS and BREAK.
 3. To steer the car, tilt your phone to the left and to the right.
-<img width="500" alt="Screenshot 2021-05-25 at 17 25 35" src="https://user-images.githubusercontent.com/59511737/119532767-79669c80-bd85-11eb-84d5-e20aa217897b.png">
+
+<img width="500" alt="Screenshot_1622014907" src="https://user-images.githubusercontent.com/71220945/119622344-57adf980-be07-11eb-869b-d99727cd2de9.png">
+
+<img width="500" alt="Screenshot_1622014911" src="https://user-images.githubusercontent.com/71220945/119622350-5977bd00-be07-11eb-82dd-793d5be268a0.png">
 
 # Auto
 1. Choose an automated play session that suits your pet’s needs.
 2. Press on the session to start. 
 3. To stop, press the session again.
 
-
 <img width="200" alt="Screenshot 2021-05-25 at 17 25 58" src="https://user-images.githubusercontent.com/59511737/119532961-ab77fe80-bd85-11eb-8636-ec8e2fd8a654.png">
 
+
+
+
 # Profile
+
+<img width="200" alt="Screenshot 2021-05-25 at 17 27 23" src="https://user-images.githubusercontent.com/59511737/119533196-e67a3200-bd85-11eb-9e84-a6a292c022d1.png">
+
 ## Edit Profile
+
+<img width="200" alt="Screenshot_1622014924" src="https://user-images.githubusercontent.com/71220945/119622616-993ea480-be07-11eb-9a2a-7379fc220ffe.png">
+
 
 You can update the following fields on this page:
 * Photo - your photo
@@ -75,12 +91,18 @@ In order to change your information:
 3. Click [CANCEL] if you want to decline changes
 
 In order to change your profile photo:
-1. Click an icon  next to your current profile  photo.
+1. Click an icon  <img width="33" alt="Screenshot 2021-05-25 at 18 48 44" src="https://user-images.githubusercontent.com/71220945/119623765-ca6ba480-be08-11eb-9255-cccc0a96b7b2.png">
+ next to your current profile  photo.
 2. Choose your new photo.
 3. Click [SAVE] to commit the changes.
 
 ## Settings
+<img width="200" alt="Screenshot_1622014932" src="https://user-images.githubusercontent.com/71220945/119622615-993ea480-be07-11eb-9d67-6c38eb2a2f70.png">
+
 ## Leave a Feedback
+
+<img width="200" alt="Screenshot_1622014932" src="https://user-images.githubusercontent.com/71220945/119623329-59c48800-be08-11eb-886f-7a6308eb993a.png">
+
 ### Report a Bug
 Please let us know so we can improve this!
 1. Click [Report a Bug] in the Feedback section
@@ -107,9 +129,6 @@ Do you know any ideas that would make our Smart Pet Buddy better? We would like 
 3. Fill in your email.
 4. Send and close this dialogue page.
 
-
-<img width="200" alt="Screenshot 2021-05-25 at 17 27 23" src="https://user-images.githubusercontent.com/59511737/119533196-e67a3200-bd85-11eb-9e84-a6a292c022d1.png">
-
 # Exit
 Navigate to the Profile section.
-Press Exit  in order to exit the application
+Press Exit <img width="34" alt="Screenshot 2021-05-25 at 18 46 55" src="https://user-images.githubusercontent.com/71220945/119623689-baec5b80-be08-11eb-8a62-71f1d9e3195a.png"> in order to exit the application
