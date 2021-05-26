@@ -30,7 +30,7 @@ In order to log in using default third-party authentication:
  in the middle of the page. 
 This must be done to control the car.
 
-<img width="200" alt="Screenshot 2021-05-25 at 17 22 47" src="https://user-images.githubusercontent.com/59511737/119528777-c9436480-bd81-11eb-86f4-dc6932cc75eb.png">
+<img width="200" alt="Screenshot_1622017081" src="https://user-images.githubusercontent.com/71220945/119626596-b07f9100-be0b-11eb-8efd-5af814a52ed6.png">
 
 # Play
 There are two options to play with a pet. Default Play screen with Manual Mode and possibility to switch to second screen with a Race mode.
