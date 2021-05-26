@@ -27,7 +27,7 @@
 
 # Documentation	
  * [User Manual](https://github.com/DIT112-V21/group-03/wiki/User-manual)	
- * [Class Diagram]
+ * [Class Diagram](https://github.com/DIT112-V21/group-03/wiki/Class-diagram)
 
 
 
