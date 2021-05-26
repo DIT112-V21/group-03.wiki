@@ -26,12 +26,12 @@ The user can provide feedback on the application.
 
 
 ## Contributors
-- Astrid Berntsson
-- Ann-Sofie Eriksson
-- Emilie Anthony
-- Ina Johnson
+- [Astrid Berntsson](https://github.com/AstridBer)
+- [Ann-Sofie Eriksson](https://github.com/sofie-a)
+- [Emilie Anthony](https://github.com/emilieanthony)
+- [Ina Johnson](https://github.com/InaJ123)
 - [Olga Ratushniak](https://github.com/olgaratu)
-- Renyuan Huang
+- [Renyuan Huang](https://github.com/hry625)
 
 
 
