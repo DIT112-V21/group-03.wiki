@@ -138,3 +138,8 @@ Do you know any ideas that would make our Smart Pet Buddy better? We would like 
 # Exit
 Navigate to the Profile section.
 Press Exit <img width="34" alt="Screenshot 2021-05-25 at 18 46 55" src="https://user-images.githubusercontent.com/71220945/119623689-baec5b80-be08-11eb-8a62-71f1d9e3195a.png"> in order to exit the application
+
+
+# Help desk	
+If you can't find an answer to your question in the user manuals, contact us via email smartpetbuddy@gmail.com and we will be happy to help you.
+
