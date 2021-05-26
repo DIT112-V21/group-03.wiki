@@ -1,4 +1,4 @@
-# Product description 
+# Product information 
 
 ## The Smart Pet Buddy App
 
