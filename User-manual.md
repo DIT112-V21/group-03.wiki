@@ -99,6 +99,39 @@ In order to change your profile photo:
 ## Settings
 <img width="200" alt="Screenshot_1622014932" src="https://user-images.githubusercontent.com/71220945/119622615-993ea480-be07-11eb-9d67-6c38eb2a2f70.png">
 
+You can use the following fields:
+* Reminders - Go to set reminders for play sessions
+* Privacy & security - Update privacy settings
+* Language - To change language settings
+
+-- Toggle buttons --
+* Connect bluetooth collar - To start connecting to bluetooth collar
+* Account activity - To receive notifications from app regarding Smart Pet Buddy
+
+### Language
+In order to change Language:
+1. Press Language and wait for pop-up window to appear
+2. Once pop-up appears, click dropdown menu
+3. Select the language of your choice
+4. Save changes by clicking [SAVE] button
+5. Click [X] in top left corner to exit the pop-up without saving changes
+
+### Privacy & security
+1. In order to change privacy & security settings:
+2. Read through the list
+3. Check boxes according to your preferences
+4. Save changes by clicking the [SAVE CHANGES] button
+
+### Reminders
+In order to set up reminders for your play sessions:
+1. Click on [Enter session name] and write something
+2. Pick a time for the reminder by clicking [MORNING], 
+[AFTERNOON] or [NIGHT]
+3. (Optional) Add notes of your choice
+4. Save reminder by selecting [SET REMINDER]
+
+
+
 ## Leave a Feedback
 
 <img width="200" alt="Screenshot_1622014932" src="https://user-images.githubusercontent.com/71220945/119623329-59c48800-be08-11eb-886f-7a6308eb993a.png">
