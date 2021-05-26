@@ -6,6 +6,9 @@ In order to sign up the application:
 1. Choose ‘Sign Up’ on a landing page.
 2. Fill in your Name, Email and Password (it should be at least 6 symbols length).
 3. Press ‘Sign Up’.
+
+<img width="200" alt="Screenshot 2021-05-25 at 17 53 40" src="https://user-images.githubusercontent.com/59511737/119619061-e587e580-be03-11eb-9dc6-2a8a3b586bbd.png">
+
 ## Log In
 In order to log in the application manually:
 1. Choose ‘Log In’ on a landing page.
