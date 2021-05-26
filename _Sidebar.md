@@ -2,17 +2,17 @@
 
  * [Home](https://github.com/DIT112-V21/group-03/wiki)
 
- * [Product information](https://github.com/DIT112-V21/group-03/wiki/Product-information)
+ * [Product Information](https://github.com/DIT112-V21/group-03/wiki/Product-information)
 
- * [Overview of requirements](https://github.com/DIT112-V21/group-03/wiki/Overview-of-requirements)
+ * [Overview of Requirements](https://github.com/DIT112-V21/group-03/wiki/Overview-of-requirements)
 
  * [Milestones](https://github.com/DIT112-V21/group-03/milestones)
 
 
 # Get started
-* [Installation guide](https://github.com/DIT112-V21/group-03/wiki/Installation-guide)
+* [Installation Guide](https://github.com/DIT112-V21/group-03/wiki/Installation-guide)
 
-* [Developer guide](https://github.com/DIT112-V21/group-03/wiki/Developer-Guide)
+* [Developer Guide](https://github.com/DIT112-V21/group-03/wiki/Developer-Guide)
 
 # Features	
  * [Basic Obstacle Avoidance](https://github.com/DIT112-V21/group-03/wiki/Basic-Obstacle-Avoidance)
