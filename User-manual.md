@@ -117,8 +117,10 @@ In order to change Language:
 5. Click [X] in top left corner to exit the pop-up without saving changes
 
 
-<img width="200" alt="Screenshot 2021-05-26 at 10 27 18" src="https://user-images.githubusercontent.com/70329958/119628924-d60d9a00-be0d-11eb-98ab-23d23d51bbf7.png">
 ### Privacy & security
+
+<img width="200" alt="Screenshot 2021-05-26 at 10 27 18" src="https://user-images.githubusercontent.com/70329958/119628924-d60d9a00-be0d-11eb-98ab-23d23d51bbf7.png">
+
 1. In order to change privacy & security settings:
 2. Read through the list
 3. Check boxes according to your preferences
