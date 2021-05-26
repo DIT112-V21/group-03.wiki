@@ -109,6 +109,8 @@ You can use the following fields:
 * Account activity - To receive notifications from app regarding Smart Pet Buddy
 
 ### Language
+<img width="200" alt="Screenshot 2021-05-26 at 10 26 58" src="https://user-images.githubusercontent.com/70329958/119628944-dc037b00-be0d-11eb-8098-d66dd8232c08.png">
+
 In order to change Language:
 1. Press Language and wait for pop-up window to appear
 2. Once pop-up appears, click dropdown menu
