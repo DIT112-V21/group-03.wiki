@@ -34,6 +34,11 @@ The car can be controlled manually by the user through a control panel or in rac
 - [Milestone - Smart Pet Buddy App](https://github.com/DIT112-V21/group-03/milestone/3)
 
 
-_Race mode_
 
 <img width="700" alt="Screenshot 2021-05-27 at 17 55 36" src="https://user-images.githubusercontent.com/59511737/119858594-e9575d00-bf14-11eb-9f7b-ee029028d404.png">
+
+_Race mode_
+
+<img width="700" alt="Screenshot 2021-05-27 at 18 08 11" src="https://user-images.githubusercontent.com/59511737/119860387-8c5ca680-bf16-11eb-8f7a-fdb71cd70ca7.png">
+
+_Automated play sessions_
