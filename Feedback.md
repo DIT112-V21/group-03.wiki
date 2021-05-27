@@ -1,4 +1,7 @@
 The user should be able to give feedback on the application.
+
+![Screenshot_1622133074](https://user-images.githubusercontent.com/59511737/119863752-2eca5900-bf1a-11eb-9a76-45d9993655b1.png)
+
 ## Requirements
 #### Functional requirements
 1. The user shall be able to leave feedback in their profile.
