@@ -1,5 +1,7 @@
 _...this page is under construction..._
 
+Welcome to the Smart Pet Buddy Guide
+
 # Technical Information
 *  Smart Pet Buddy is an application developed using Flutter. 
 *  Information is stored in Google Firebase.
