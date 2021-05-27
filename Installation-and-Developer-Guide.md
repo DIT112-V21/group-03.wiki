@@ -63,12 +63,12 @@ We used Wiredash.io  to collect bug reports, feature wishes and make it easy for
 [Firestore & Firebase](https://firebase.google.com)
 
 First, we create a database for particle integration. In this project, we use a firebase database because of its features.
-Go to https://console.firebase.google.com/
-Sign in with your google account
-Click "Create Project" 
-Fill required information
-Next, we create a collection in the Firestore  database.
-Press "START COLLECTION" and give it the name you want and press "SAVE"
+* Go to https://console.firebase.google.com/
+* Sign in with your google account
+* Click "Create Project" 
+* Fill required information
+* Next, we create a collection in the Firestore  database.
+* Press "START COLLECTION" and give it the name you want and press "SAVE"
 
 ## SmartCar Platform
 * Getting started with the [SmartCar Platform](https://www.hackster.io/platisd/getting-started-with-the-smartcar-platform-1648ad)
