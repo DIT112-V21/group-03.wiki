@@ -51,7 +51,7 @@ Android Studio is a good editor for running Flutter and comes with its own virtu
 Link to YouTube video detailing how to run Android Studio with Flutter
 iOS (macOS)
 In order to run Flutter apps on iOS devices, you must use a macOS computer that has Xcode installed.
-### Installing Xcode  
+### Installing [Xcode](https://www.youtube.com/watch?v=g-Lsk7ypjDI) 
 After installing Xcode, open the iOS emulator either by typing "Simulator" in Spotlight Search or by typing the line `open -a Simulator` in the terminal.
 
 ### Collecting feedback
