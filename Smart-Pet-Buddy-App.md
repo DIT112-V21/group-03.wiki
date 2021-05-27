@@ -42,3 +42,7 @@ _Race mode_
 <img width="700" alt="Screenshot 2021-05-27 at 18 11 46" src="https://user-images.githubusercontent.com/59511737/119860866-0b51df00-bf17-11eb-9e31-4d78db5bc752.png">
 
 _Automated play sessions_
+
+<img width="700" alt="Screenshot 2021-05-27 at 17 30 26" src="https://user-images.githubusercontent.com/59511737/119855523-456cb200-bf12-11eb-9075-fd1941932209.png">
+
+_Manual control_
