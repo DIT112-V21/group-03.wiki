@@ -11,8 +11,6 @@ Welcome to the Smart Pet Buddy Guide. Here you will find all information on how 
 
 Before you get started, consider having the following installed on your computer can make the setup process smoother
 
-Windows:
-
 Mac:
 [Homebrew](https://brew.sh/) 
 
