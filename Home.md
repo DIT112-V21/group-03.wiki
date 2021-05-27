@@ -21,7 +21,7 @@ The user can provide feedback on the application.
 
 ## Documentation
 - #### [User manual](https://github.com/DIT112-V21/group-03/wiki/User-manual)
-- #### [Installation guide](https://github.com/DIT112-V21/group-03/wiki/Installation-guide)
+- #### [Installation and Developer Guide](https://github.com/DIT112-V21/group-03/wiki/Installation-and-Developer-Guide)
 - #### [Class diagram (?)](add link)
 
 
