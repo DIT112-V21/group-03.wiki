@@ -21,8 +21,8 @@ Mac:
 
 To get started, please make sure you have the following software installed on your computer:
 
-Install the [MQTT] (https://www.emqx.io/downloads#broker) on your development machine. For more information please visit https://mqtt.org
-Download and install the [Arduino IDE] (https://www.arduino.cc/en/Guide)
+Install the [MQTT](https://www.emqx.io/downloads#broker) on your development machine. For more information please visit https://mqtt.org
+Download and install the [Arduino IDE](https://www.arduino.cc/en/Guide)
 Download and install [SMCE](https://github.com/ItJustWorksTM/smce-gd/wiki)
 ### Installing Flutter
 Flutter is currently supported by Windows, macOS, and Linux. Visit the links below to get a full in-depth guide to installing [Flutter](https://flutter.dev/docs/get-started/install) for your operating system.
@@ -39,7 +39,7 @@ Download and install the IDE you prefer:
 
 - [Android Studio](https://developer.android.com/studio) 
 
--  [VSC] (https://code.visualstudio.com/)
+-  [VSC](https://code.visualstudio.com/)
 
 
 ### Emulators
