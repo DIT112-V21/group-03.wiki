@@ -53,7 +53,7 @@ In order to run Flutter apps on iOS devices, you must use a macOS computer that 
 After installing Xcode, open the iOS emulator either by typing "Simulator" in Spotlight Search or by typing the line open -a Simulator in the terminal.
 
 ### Collecting feedback
-We used Wiredash.io  to collect bug reports, feature wishes and make it easy for your users to get in touch with us. To join the application storage request an access by following the [Wiredash link] (https://console.wiredash.io/invite/s3t9jhlvlzy02ukibg29tfs51clhpb1oom8qnie2rbob0m3yxmz1y2g268pe5aj0sw6xlpr0uatenyeca94n5e8pzppv75xjqygzmyl2dr3ceji2hybtyba5txl9hzz1)
+We used Wiredash.io  to collect bug reports, feature wishes and make it easy for your users to get in touch with us. To join the application storage request an access by following the [Wiredash link](https://console.wiredash.io/invite/s3t9jhlvlzy02ukibg29tfs51clhpb1oom8qnie2rbob0m3yxmz1y2g268pe5aj0sw6xlpr0uatenyeca94n5e8pzppv75xjqygzmyl2dr3ceji2hybtyba5txl9hzz1)
 
 ### Google integration
 [Firestore & Firebase](https://firebase.google.com)
