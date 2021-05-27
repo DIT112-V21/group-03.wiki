@@ -47,15 +47,16 @@ Download and install the IDE you prefer:
 ### Emulators
 
 Apps made using Flutter work on both iOS and Android devices. In order to see the app in realtime, an emulator must be installed.
-###Android (Windows, macOS, Linux)
+### Android (Windows, macOS, Linux)
 Android Studio is a good editor for running Flutter and comes with its own virtual devices for emulation.
 Link to YouTube video detailing how to run Android Studio with Flutter
-###iOS (macOS)
+### iOS (macOS)
 In order to run Flutter apps on iOS devices, you must use a macOS computer that has Xcode installed.
 #### Installing [Xcode](https://www.youtube.com/watch?v=g-Lsk7ypjDI) 
 After installing Xcode, open the iOS emulator either by typing "Simulator" in Spotlight Search or by typing the line `open -a Simulator` in the terminal.
 
 ### Collecting feedback
+
 We used Wiredash.io  to collect bug reports, feature wishes and make it easy for your users to get in touch with us. To join the application storage request an access by following the [Wiredash link](https://console.wiredash.io/invite/s3t9jhlvlzy02ukibg29tfs51clhpb1oom8qnie2rbob0m3yxmz1y2g268pe5aj0sw6xlpr0uatenyeca94n5e8pzppv75xjqygzmyl2dr3ceji2hybtyba5txl9hzz1)
 
 ### Google integration
