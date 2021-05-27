@@ -11,7 +11,7 @@ Welcome to the Smart Pet Buddy Guide. Here you will find all information on how 
 
 Before you get started, consider having the following installed on your computer can make the setup process smoother
 
-Mac:
+* Mac:
 [Homebrew](https://brew.sh/) 
 
 
@@ -33,7 +33,7 @@ Flutter is currently supported by Windows, macOS, and Linux. Visit the links bel
 
 As of the last commit made to this project, there are no known bugs, however if the user has trouble getting Flutter to run, debugging tools such as Flutter Inspector may help resolve the issue.
 
-[How to Use Flutter Inspector ](https://flutter.dev/docs/development/tools/devtools/inspector)
+* [How to Use Flutter Inspector ](https://flutter.dev/docs/development/tools/devtools/inspector)
 
 ### Installing the IDE
 
@@ -70,21 +70,6 @@ First, we create a database for particle integration. In this project, we use a 
 * Next, we create a collection in the Firestore  database.
 * Press "START COLLECTION" and give it the name you want and press "SAVE"
 
-## SmartCar Platform
-* Getting started with the [SmartCar Platform](https://www.hackster.io/platisd/getting-started-with-the-smartcar-platform-1648ad)
-* Getting started with [Arduino CLI](https://arduino.github.io/arduino-cli/latest/getting-started/)
-* [SmartCar Shield Library](https://www.arduinolibraries.info/libraries/smartcar-shield)
-* How to use the [SmartCar Library](https://platisd.github.io/smartcar_shield/)
-
-## Flutter
-
-https://dart.dev/
-https://flutter.dev/docs 
-
-## C++
-https://www.geeksforgeeks.org/c-plus-plus/  
-https://www.cplusplus.com/ 
-
 ## Getting started
 * In Android Studio, open the project by selecting [FILE], then [Open..]
 * Find the cloned repository folder in your computer, double click and make sure to select “smart_pet_buddy” folder (this way Android Studio will recognize that it’s a flutter project)
@@ -97,4 +82,21 @@ https://www.cplusplus.com/
 * Before you run the app you should **run flutter pub get** to get all of the dependencies. 
 * Open Android Studio simulator and run the application
 * Open and run the smart car sketch in the SMCE emulator
+
+## Resources
+
+### SmartCar Platform
+* Getting started with the [SmartCar Platform](https://www.hackster.io/platisd/getting-started-with-the-smartcar-platform-1648ad)
+* Getting started with [Arduino CLI](https://arduino.github.io/arduino-cli/latest/getting-started/)
+* [SmartCar Shield Library](https://www.arduinolibraries.info/libraries/smartcar-shield)
+* How to use the [SmartCar Library](https://platisd.github.io/smartcar_shield/)
+
+### Flutter
+
+https://dart.dev/
+https://flutter.dev/docs 
+
+### C++
+https://www.geeksforgeeks.org/c-plus-plus/  
+https://www.cplusplus.com/ 
 
