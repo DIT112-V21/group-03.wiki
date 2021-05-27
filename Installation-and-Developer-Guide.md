@@ -30,9 +30,10 @@ Flutter is currently supported by Windows, macOS, and Linux. Visit the links bel
 *  [Windows](https://flutter.dev/docs/get-started/install/windows)
 *  [macOS](https://flutter.dev/docs/get-started/install/macos)
 *  [Linux](https://flutter.dev/docs/get-started/install/linux)
-As of the last commit made to this project, there are no known bugs, however if the user has trouble getting Flutter to run, debugging tools such as Flutter Inspector may help resolve the issue.
-How to Use Flutter Inspector
 
+As of the last commit made to this project, there are no known bugs, however if the user has trouble getting Flutter to run, debugging tools such as Flutter Inspector may help resolve the issue.
+
+[How to Use Flutter Inspector ](https://flutter.dev/docs/development/tools/devtools/inspector)
 
 ### Installing the IDE
 
