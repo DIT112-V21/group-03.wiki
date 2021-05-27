@@ -27,9 +27,9 @@ To get started, please make sure you have the following software installed on yo
 
 ### Installing Flutter
 Flutter is currently supported by Windows, macOS, and Linux. Visit the links below to get a full in-depth guide to installing [Flutter](https://flutter.dev/docs/get-started/install) for your operating system.
-Windows
-macOS
-Linux
+*  [Windows](https://flutter.dev/docs/get-started/install/windows)
+*  [macOS](https://flutter.dev/docs/get-started/install/macos)
+*  [Linux](https://flutter.dev/docs/get-started/install/linux)
 As of the last commit made to this project, there are no known bugs, however if the user has trouble getting Flutter to run, debugging tools such as Flutter Inspector may help resolve the issue.
 How to Use Flutter Inspector
 
