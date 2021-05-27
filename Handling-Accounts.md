@@ -1,4 +1,5 @@
 The system only allows authorised users. They can log in/out and handle their account details.
+
 ## Requirements
 #### Functional requirements
 1. The system should be allowed only for an authorised user
@@ -24,3 +25,7 @@ The system only allows authorised users. They can log in/out and handle their ac
 
 #### Milestone
 - [Milestone - Handling Accounts](https://github.com/DIT112-V21/group-03/milestone/6)
+
+<img width="300" alt="Screenshot 2021-05-25 at 17 53 40" src="https://user-images.githubusercontent.com/59511737/119862411-c62eac80-bf18-11eb-819d-6ee3cabbd26d.png">
+
+_Login/ Sign-up page_
