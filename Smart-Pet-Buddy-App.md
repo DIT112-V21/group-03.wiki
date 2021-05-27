@@ -39,6 +39,6 @@ The car can be controlled manually by the user through a control panel or in rac
 
 _Race mode_
 
-<img width="700" alt="Screenshot 2021-05-27 at 18 08 11" src="https://user-images.githubusercontent.com/59511737/119860387-8c5ca680-bf16-11eb-8f7a-fdb71cd70ca7.png">
+<img width="700" alt="Screenshot 2021-05-27 at 18 11 46" src="https://user-images.githubusercontent.com/59511737/119860866-0b51df00-bf17-11eb-9e31-4d78db5bc752.png">
 
 _Automated play sessions_
