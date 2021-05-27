@@ -7,7 +7,7 @@
 
 
 # Get started
-* [InstallationGuide](https://github.com/DIT112-V21/group-03/wiki/Developer-Guide)
+* [Installation Guide](https://github.com/DIT112-V21/group-03/wiki/Developer-Guide)
 * [Developer Guide](https://github.com/DIT112-V21/group-03/wiki/Developer-Guide)
 
 # Features	
