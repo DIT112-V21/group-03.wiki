@@ -7,8 +7,7 @@
 
 
 # Get started
-* [Installation Guide](https://github.com/DIT112-V21/group-03/wiki/Developer-Guide)
-* [Developer Guide](https://github.com/DIT112-V21/group-03/wiki/Developer-Guide)
+* [Installation and Developer Guide](https://github.com/DIT112-V21/group-03/wiki/Developer-Guide)
 
 # Features	
  * [Basic Obstacle Avoidance](https://github.com/DIT112-V21/group-03/wiki/Basic-Obstacle-Avoidance)
