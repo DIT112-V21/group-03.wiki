@@ -29,3 +29,9 @@ The system only allows authorised users. They can log in/out and handle their ac
 <img width="300" alt="Screenshot 2021-05-25 at 17 53 40" src="https://user-images.githubusercontent.com/59511737/119862411-c62eac80-bf18-11eb-819d-6ee3cabbd26d.png">
 
 _Login/ Sign-up page_
+
+<img width="300" alt="Screenshot 2021-05-25 at 17 27 23" src="https://user-images.githubusercontent.com/59511737/119862728-186fcd80-bf19-11eb-8492-95eeeda6bc4a.png">
+
+_Profile page_
+
+
