@@ -1,7 +1,5 @@
 The user should be able to give feedback on the application.
 
-![Screenshot_1622133074](https://user-images.githubusercontent.com/59511737/119863752-2eca5900-bf1a-11eb-9a76-45d9993655b1.png)
-
 ## Requirements
 #### Functional requirements
 1. The user shall be able to leave feedback in their profile.
@@ -17,3 +15,5 @@ The user should be able to give feedback on the application.
 - [User Feedback](https://github.com/DIT112-V21/group-03/issues/72)
 #### Milestone
 - [Milestone - Feedback](https://github.com/DIT112-V21/group-03/milestone/5)
+
+<img width="300" alt="Screenshot 2021-05-27 at 17 30 26" src="https://user-images.githubusercontent.com/59511737/119863752-2eca5900-bf1a-11eb-9a76-45d9993655b1.png">
