@@ -1,3 +1,4 @@
+## Camera Feature
 A camera on the car allows the user to view in real-time what the car can see.
 
 <img width="700" alt="Screenshot 2021-05-27 at 17 30 26" src="https://user-images.githubusercontent.com/59511737/119855523-456cb200-bf12-11eb-9075-fd1941932209.png">
