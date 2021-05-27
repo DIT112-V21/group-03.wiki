@@ -1,4 +1,7 @@
-The car can be controlled manually by the user and it can also provide an automatic mode.
+The car can be controlled manually by the user through a control panel or in race mode, and it can also provide an automatic mode.
+
+<img width="700" alt="Screenshot 2021-05-27 at 17 55 36" src="https://user-images.githubusercontent.com/59511737/119858594-e9575d00-bf14-11eb-9f7b-ee029028d404.png">
+
 ## Requirements
 #### Functional requirements
 1. The application should allow users to control the car remotely.
