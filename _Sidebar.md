@@ -18,7 +18,8 @@
  * [Feedback](https://github.com/DIT112-V21/group-03/wiki/Feedback)
 
 # Documentation	
- * [User Manual](https://github.com/DIT112-V21/group-03/wiki/User-manual)	
+ * [User Manual](https://github.com/DIT112-V21/group-03/wiki/User-manual)
+ * [Component Diagram](https://github.com/DIT112-V21/group-03/wiki/Component-diagram)	
 
 
 
