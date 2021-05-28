@@ -1,11 +1,15 @@
 Welcome to the Smart Pet Buddy Guide. Here you will find all information on how to install and develop the application.
 
+***
+
 ## Technical Information
 *  Smart Pet Buddy is a mobile application developed using Flutter. 
 *  Information is stored in Google Firebase.
 *  The communication between the car and the app is handled through MQTT. 
 *  The emulator the car is running on is the SMCE. 
 *  Wiredash is used to collect feedback from the user.
+
+***
 
 ## Pre-Installation
 
@@ -14,6 +18,8 @@ Before you get started, consider having the following installed on your computer
 * Mac:
 [Homebrew](https://brew.sh/) 
 
+
+***
 
 ## Installation
 
@@ -70,6 +76,8 @@ First, we create a database for particle integration. In this project, we use a 
 * Next, we create a collection in the Firestore  database.
 * Press "START COLLECTION" and give it the name you want and press "SAVE"
 
+***
+
 ## Getting started
 * In Android Studio, open the project by selecting [FILE], then [Open..]
 * Find the cloned repository folder in your computer, double click and make sure to select “smart_pet_buddy” folder (this way Android Studio will recognize that it’s a flutter project)
@@ -82,6 +90,9 @@ First, we create a database for particle integration. In this project, we use a 
 * Before you run the app you should **run flutter pub get** to get all of the dependencies. 
 * Open Android Studio simulator and run the application
 * Open and run the smart car sketch in the SMCE emulator
+
+***
+
 
 ## Resources
 
