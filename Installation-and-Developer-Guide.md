@@ -48,6 +48,21 @@ Download and install the IDE you prefer:
 - [Android Studio](https://developer.android.com/studio) 
 
 -  [VSC](https://code.visualstudio.com/)
+***
+
+## Getting started
+* Clone our [repository](https://github.com/DIT112-V21/group-03)
+* In Android Studio, open the project by selecting [FILE], then [Open..]
+* Find the cloned repository folder in your computer, double click and make sure to select “smart_pet_buddy” folder (this way Android Studio will recognize that it’s a flutter project)
+* Go to the “pubspec.yaml” file in the side menu or see if the “flutter pub get” command appears somewhere. Make sure to click it and let it run and make sure all dependencies are set up correctly.
+* Open SMCE emulator and click on [+] to select a new sketch to open
+* Choose the provided sketch ending with ”.ino” and click [COMPILE]
+* Make sure the “smart_pet_buddy” application is running and you have pressed the [CONNECT] button on homepage, before you start the sketch
+* When you start the sketch, you should be able to steer the car using the controls in the “smart_pet_buddy”. If you’re using race mode, the car will respond to the movements  you make by tilting your mobile device.
+* Make sure you have your Mqtt broker running before you run our application or the arduino sketch.
+* Open Android Studio simulator and run the application
+* Open and run the smart car sketch in the SMCE emulator
+***
 
 
 ### Emulators
@@ -75,24 +90,6 @@ First, we create a database for particle integration. In this project, we use a 
 * Fill required information
 * Next, we create a collection in the Firestore  database.
 * Press "START COLLECTION" and give it the name you want and press "SAVE"
-
-***
-
-## Getting started
-* In Android Studio, open the project by selecting [FILE], then [Open..]
-* Find the cloned repository folder in your computer, double click and make sure to select “smart_pet_buddy” folder (this way Android Studio will recognize that it’s a flutter project)
-* Go to the “pubspec.yaml” file in the side menu or see if the “flutter pub get” command appears somewhere. Make sure to click it and let it run and make sure all dependencies are set up correctly.
-*Open SMCE emulator and click on [+] to select a new sketch to open
-* Choose the provided sketch ending with ”.ino” and click [COMPILE]
-* Make sure the “smart_pet_buddy” application is running and you have pressed the [CONNECT] button on homepage, before you start the sketch
-*When you start the sketch, you should be able to steer the car using the controls in the “smart_pet_buddy”. If you’re using race mode, the car will respond to the movements  you make by tilting your mobile device.
-* Clone this [repository](https://github.com/DIT112-V21/group-03)
-* Before you run the app you should **run flutter pub get** to get all of the dependencies. 
-* Open Android Studio simulator and run the application
-* Open and run the smart car sketch in the SMCE emulator
-
-***
-
 
 ## Resources
 
