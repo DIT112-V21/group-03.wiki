@@ -27,12 +27,13 @@ In order to log in using default third-party authentication:
 
 
 # Homepage
-* To connect to the smart car, press the button <img width="50" alt="Screenshot 2021-05-25 at 17 19 44" src="https://user-images.githubusercontent.com/71220945/119623893-e8390980-be08-11eb-987c-15856c5b8ac7.png">
- in the middle of the page. 
-This must be done to control the car.
 
 <img width="200" alt="Screenshot_20210530-191557" src="https://user-images.githubusercontent.com/63287104/120114381-43f3f180-c17f-11eb-9434-248db2757e3c.jpg">
 <!--<img width="200" alt="Screenshot_1622017081" src="https://user-images.githubusercontent.com/71220945/119626596-b07f9100-be0b-11eb-8efd-5af814a52ed6.png">-->
+
+* To connect to the smart car, enter the the brokers adress and press the button <img width="50" alt="Screenshot 2021-05-25 at 17 19 44" src="https://user-images.githubusercontent.com/71220945/119623893-e8390980-be08-11eb-987c-15856c5b8ac7.png">
+ in the middle of the page. 
+This must be done to control the car.
 
 # Play
 There are two options to play with a pet. Default Play screen with Manual Mode and possibility to switch to second screen with a Race mode.
