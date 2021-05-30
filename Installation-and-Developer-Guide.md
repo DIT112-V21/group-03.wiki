@@ -56,10 +56,10 @@ Download and install the IDE you prefer:
 * Find the cloned repository folder in your computer, double click and make sure to select “smart_pet_buddy” folder (this way Android Studio will recognize that it’s a flutter project)
 * Go to the “pubspec.yaml” file in the side menu or see if the “flutter pub get” command appears somewhere. Make sure to click it and let it run and make sure all dependencies are set up correctly.
 * Make sure you have your Mqtt broker running before you run our application or the arduino sketch.
-* Open SMCE emulator and click on [+] to select our smartcar.ino sketch and click [COMPILE].
-* When you start the sketch, you should be able to steer the car using the controls in the “smart_pet_buddy”. If you’re using race mode, the car will respond to the movements  you make by tilting your mobile device.
 * Open Android Studio simulator and run the application
 * After you sign up/log in with your own account, you will be able to enter your own MQTT broker's address. After connecting our smart pet buddy application to the broker, you can controller the smart car in SMCE emulator either with manual mode, race mode and pre-defined moving pattern.
+* Open SMCE emulator and click on [+] to select our smartcar.ino sketch and click [COMPILE].
+* When you start the sketch, you should be able to steer the car using the controls in the “smart_pet_buddy”. If you’re using race mode, the car will respond to the movements  you make by tilting your mobile device.
 ***
 
 
