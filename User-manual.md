@@ -2,7 +2,8 @@
 
 <img width="200" alt="Screenshot_1622014797" src="https://user-images.githubusercontent.com/71220945/119621401-5d570f80-be06-11eb-930d-bceb70ed965f.png">
 <img width="200" alt="Screenshot_1622014458" src="https://user-images.githubusercontent.com/71220945/119620836-bc685480-be05-11eb-8b38-a15d0915d02d.png">
-<img width="200" alt="Screenshot_1622014454" src="https://user-images.githubusercontent.com/71220945/119620921-d1dd7e80-be05-11eb-818e-a9594caed8cf.png">
+<!-- <img width="200" alt="Screenshot_1622014454" src="https://user-images.githubusercontent.com/71220945/119620921-d1dd7e80-be05-11eb-818e-a9594caed8cf.png"> -->
+<img width="200" alt="Screenshot_20210530-191551" src="https://user-images.githubusercontent.com/63287104/120114285-c0d29b80-c17e-11eb-93c0-12b8df341d83.jpg">
 
 ## Sign Up
 The application is designed only for registered users.
@@ -30,7 +31,8 @@ In order to log in using default third-party authentication:
  in the middle of the page. 
 This must be done to control the car.
 
-<img width="200" alt="Screenshot_1622017081" src="https://user-images.githubusercontent.com/71220945/119626596-b07f9100-be0b-11eb-8efd-5af814a52ed6.png">
+<img width="200" alt="Screenshot_20210530-191557" src="https://user-images.githubusercontent.com/63287104/120114381-43f3f180-c17f-11eb-9434-248db2757e3c.jpg">
+<!--<img width="200" alt="Screenshot_1622017081" src="https://user-images.githubusercontent.com/71220945/119626596-b07f9100-be0b-11eb-8efd-5af814a52ed6.png">-->
 
 # Play
 There are two options to play with a pet. Default Play screen with Manual Mode and possibility to switch to second screen with a Race mode.
